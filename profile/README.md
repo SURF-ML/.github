@@ -18,6 +18,7 @@ Besides the official projects below, there are additional repositories to suppor
 | GPT-NL       | [Website](https://www.surf.nl/en/themes/artificial-intelligence/gpt-nl) | TBA |
 | Hereditary   | [Website](https://hereditary-project.eu/) | TBA |
 | OpenEuroLLM  | [Website](https://openeurollm.eu/) |  [GitHub](https://github.com/OpenEuroLLM) |
+| OSAPI   | TBA | https://github.com/SURF-ML/ai4science-client |
 
 Finished projects:
 
